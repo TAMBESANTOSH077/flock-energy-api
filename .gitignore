@@ -1,0 +1,50 @@
+# Python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+.venv/
+venv/
+env/
+
+# Environment
+
+.env
+
+# VS Code
+
+.vscode/
+
+# Pytest
+
+.pytest_cache/
+
+# macOS
+
+.DS_Store
+
+# Logs
+
+*.log
+
+# Build
+
+build/
+dist/
+
+# Coverage
+
+.coverage
+htmlcov/
+
+# IDE
+
+.idea/
+
+# OpenAPI
+
+*.bak
