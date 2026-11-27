@@ -7,8 +7,6 @@ This project provides a clean REST API wrapper over the legacy Urja Meter Ops we
 The original portal requires users to log in through a browser and manually navigate pages to retrieve smart meter information. This API automates authentication, session handling, data extraction, and exposes structured REST endpoints for external applications.
 
 ---
-
-
 ## Features
 
 - FastAPI REST API
